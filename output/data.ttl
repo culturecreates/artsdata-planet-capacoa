@@ -2000,7 +2000,7 @@ member:194 a <https://schema.org/Organization>;
   schema:additionalType capacoa:Genres_cir,
     capacoa:PrimaryActivity_pres,
     capacoa:LegalForm_Municipal-corporation,
-    capacoa:TermsConditions_agree-v12,
+    capacoa:TermsConditions_agree-and-disclose-v12,
     capacoa:PresentingFormat_series,
     capacoa:Genres_com,
     capacoa:Genres_dan,
@@ -2037,7 +2037,8 @@ member:194 a <https://schema.org/Organization>;
   schema:url <https://cowichanpac.ca/>;
   ebu_core:hasAgentBiography """Since 1978, the Cowichan Performing Arts Centre (formerly known as the Cowichan Theatre) has been the premier entertainment venue in the Cowichan Region welcoming tens of thousands of visitors, patrons, performers and artists to this exceptional 731-seat, proscenium arch theatre. 
 
-The Cowichan Performing Arts Centre serves the Cowichan Region as a community theatre for local groups, as a roadhouse for touring professional artists, and as a conference facility. The CPAC has an annual, award winning Presenting Series curated by Arts and Culture Division Manager, Patrick LeBlanc."""@en .
+The Cowichan Performing Arts Centre serves the Cowichan Region as a community theatre for local groups, as a roadhouse for touring professional artists, and as a conference facility. The CPAC has an annual, award winning Presenting Series curated by Arts and Culture Division Manager, Patrick LeBlanc."""@en;
+  wikidata_property:P8860 "106990617" .
 
 member:195 a <https://schema.org/Organization>;
   schema:additionalType capacoa:Genres_cir,
@@ -6944,6 +6945,58 @@ Through BGB Culture &amp; Creative Alliance, he is committed to advancing cultur
 With an extensive background in corporate leadership, strategic partnerships, and event management, Bishop brings a unique combination of business expertise and creative vision to Canada’s performing arts sector.
 
 He is passionate about strengthening Canada’s cultural landscape, amplifying diverse artistic voices, and building meaningful partnerships that contribute to a more inclusive and vibrant performing arts community."""@en .
+
+member:415 a <https://schema.org/Organization>;
+  schema:additionalType capacoa:Genres_dan,
+    capacoa:PrimaryActivity_pres,
+    capacoa:CharitableStatus_Not-a-charitable-organization,
+    capacoa:LegalForm_Not-for-profit-organization,
+    capacoa:TermsConditions_agree-and-disclose-v12,
+    capacoa:PresentingFormat_festival-series,
+    capacoa:Genres_film,
+    capacoa:Genres_mus,
+    capacoa:Genres_oth,
+    capacoa:Genres_the,
+    capacoa:PresenterType_Multidisciplinary;
+  schema:address [
+    a schema:PostalAddress;
+    schema:addressCountry "CA";
+    schema:addressLocality "Kitchener";
+    schema:addressRegion "ON"
+  ];
+  schema:alternateName "IRL Festival";
+  schema:legalName "Tara Arts Inc"@en;
+  schema:location [
+    a schema:Role;
+    schema:location [
+      a schema:Place;
+      schema:name "Registry Theatre"
+    ];
+    schema:roleName "Main presentation venue (as rental client)"
+  ];
+  schema:name "IRL Festival"@en,
+    "IRL Festival";
+  schema:url <https://www.irishreallifekw.com/>, [
+    a schema:Role;
+    schema:roleName "Events Webpage";
+    schema:url <https://www.irishreallifekw.com/eventpage>
+  ];
+  ebu_core:hasAgentBiography """Driven by people passionate about Irish culture in Waterloo Region, we are a not-for-profit festival celebrating Ireland’s rich history and dynamic, evolving contemporary culture through music, dance, film, literary arts, theatre, visual arts and more.  The IRL Festival reflects how Irish culture continues to grow, adapt and connect as the diaspora takes root in new landscapes beyond Ireland.
+
+VISION STATEMENT
+
+To create a positive Irish cultural experience for Waterloo Region.
+
+
+MISSION STATEMENT
+
+To showcase the rich scope of contemporary and traditional Irish culture through a variety of year round events."""@en;
+  wikidata_property:P8860 "704726330" .
+
+member:416 a <https://schema.org/Person>;
+  schema:additionalType capacoa:PrimaryActivity_prod,
+    capacoa:TermsConditions_agree-v12;
+  schema:name "Joshua Marchesini" .
 
 member:42 a <https://schema.org/Organization>;
   schema:additionalType capacoa:Genres_cir,
