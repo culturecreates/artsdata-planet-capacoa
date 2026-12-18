@@ -2909,14 +2909,21 @@ member:238 a <https://schema.org/Person>;
   schema:address [
     a schema:PostalAddress;
     schema:addressCountry "CA";
-    schema:addressLocality "Montreal";
+    schema:addressLocality "Quebec";
     schema:addressRegion "QC"
   ];
   schema:hasOccupation wikidata_entity:Q483501;
   schema:identifier "Q112602688";
   schema:name "petrikor danse";
   schema:sameAs <http://kg.artsdata.ca/resource/K2-4320>;
-  schema:url <https://www.petrikordanse.com> .
+  schema:url <https://www.petrikordanse.com>;
+  ebu_core:hasAgentBiography """ARTISTIC VISION
+Dance is a means for change
+Petrikor Danse focuses on interdisciplinary collaborative work. Its mandate is to provide audiences with complete artistic experiences that generate a place of reflection and dialogue. Petrikor seeks to democratize art by combining different art forms and investing in socially engaged subjects."""@en,
+    """VISION ARTISTIQUE
+La dance comme vecteur de changement
+La Compagnie Petrikor Danse développe des oeuvres interdisciplinaires et collaboratives.
+Son ambition est de proposer au public des expériences artistiques totales, et qui laissent place à la réflexion et au dialogue. La compagnie vise à démocratiser l'art en explorant différents médiums et en investissant des sujets socialement engagés."""@fr .
 
 member:239 a <https://schema.org/Organization>;
   schema:additionalType capacoa:Genres_cir,
